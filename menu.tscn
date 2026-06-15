@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bkb16gm4f73x5"]
 
+[ext_resource type="Script" uid="uid://dgimt6jufu4rr" path="res://menu.gd" id="1_mae5d"]
 [ext_resource type="Texture2D" uid="uid://b3dd4sosrv78j" path="res://pixel-art-ancient-ruins_611870-9986.png" id="1_ouk20"]
 [ext_resource type="FontFile" uid="uid://bty70jemulqlq" path="res://Rock's Death.ttf" id="2_mae5d"]
 
@@ -30,6 +31,7 @@ anchor_bottom = 1.0
 offset_left = -1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_mae5d")
 
 [node name="Fundo" type="Panel" parent="." unique_id=1855525365]
 layout_mode = 1
@@ -82,3 +84,6 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_kk3ma")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
 theme_override_styles/hover = SubResource("StyleBoxFlat_iqepy")
 text = "S a i r"
+
+[connection signal="pressed" from="Botões/Jogar" to="." method="_on_jogar_pressed"]
+[connection signal="pressed" from="Botões/Sair" to="." method="_on_sair_pressed"]

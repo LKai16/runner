@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://c30q2pg4uaasw"]
+
+[ext_resource type="Script" uid="uid://by712q4hs4reh" path="res://jogo.gd" id="1_yq54j"]
+[ext_resource type="Texture2D" uid="uid://c1q0cygiwl6a7" path="res://baixados.jpg" id="2_1ap6j"]
+[ext_resource type="Texture2D" uid="uid://cvow1x2qu2hmk" path="res://baixados (1).jpg" id="3_qn35j"]
+[ext_resource type="Texture2D" uid="uid://coo3w1w87qpp1" path="res://Камни_пиксель-арт-removebg-preview.png" id="4_1ap6j"]
+[ext_resource type="Texture2D" uid="uid://dvdbxluwhpr78" path="res://baixados__2_-removebg-preview.png" id="5_qn35j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8c340"]
+size = Vector2(2312, 140.5)
+
+[node name="jogo" type="Node2D" unique_id=1538258619]
+script = ExtResource("1_yq54j")
+
+[node name="fundo" type="Sprite2D" parent="." unique_id=1345863460]
+position = Vector2(1151.0001, -4.7683716e-07)
+rotation = 1.5668353
+scale = Vector2(0.8806518, 0.8800793)
+texture = ExtResource("2_1ap6j")
+centered = false
+
+[node name="fundo2" type="Sprite2D" parent="." unique_id=1050402780]
+position = Vector2(1150.3014, 646.6158)
+rotation = -1.5699488
+scale = Vector2(0.8782472, 0.8653747)
+texture = ExtResource("2_1ap6j")
+centered = false
+
+[node name="chao" type="Sprite2D" parent="." unique_id=503271756]
+position = Vector2(0, 591)
+scale = Vector2(2.344, 0.25)
+texture = ExtResource("3_qn35j")
+centered = false
+
+[node name="chao2" type="Sprite2D" parent="." unique_id=1140305795]
+position = Vector2(1151, 591)
+scale = Vector2(2.358, 0.25)
+texture = ExtResource("3_qn35j")
+centered = false
+
+[node name="ChaoFisico" type="StaticBody2D" parent="." unique_id=632640625]
+
+[node name="CorpoChao" type="CollisionShape2D" parent="ChaoFisico" unique_id=332082133]
+position = Vector2(1172, 662.25)
+shape = SubResource("RectangleShape2D_8c340")
+
+[node name="balao" type="Sprite2D" parent="." unique_id=285083018]
+position = Vector2(626, 498.75)
+scale = Vector2(0.464, 0.399)
+texture = ExtResource("4_1ap6j")
+
+[node name="balao2" type="Sprite2D" parent="." unique_id=1667329382]
+position = Vector2(1785, 512)
+scale = Vector2(0.49, 0.39800003)
+texture = ExtResource("4_1ap6j")
+
+[node name="meio" type="Sprite2D" parent="." unique_id=342784686]
+position = Vector2(206, 377)
+texture = ExtResource("5_qn35j")
+
+[node name="meio2" type="Sprite2D" parent="." unique_id=655564908]
+position = Vector2(2045, 375)
+texture = ExtResource("5_qn35j")
