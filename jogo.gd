@@ -17,3 +17,17 @@ func _process(delta:float) -> void:
 		$chao.position.x = 1152
 	if $chao2.position.x < -1152:
 		$chao2.position.x = 1152
+		
+	$balao.position.x -= velocidade*delta*0.02
+	$balao2.position.x -= velocidade*delta*0.02
+	if $balao.position.x < -1152:
+		$balao.position.x = 1152
+	if $balao2.position.x < -1152:
+		$balao2.position.x = 1152
+		
+	$meio.position.x -= velocidade*delta*0.02
+	$meio2.position.x -= velocidade*delta*0.02
+	if $meio.position.x < -1152:
+		$meio.position.x = 1152
+	if $meio2.position.x < -1152:
+		$meio2.position.x = 1152

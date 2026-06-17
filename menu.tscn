@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bkb16gm4f73x5"]
+[gd_scene load_steps=11 format=3 uid="uid://bkb16gm4f73x5"]
 
 [ext_resource type="Script" uid="uid://dgimt6jufu4rr" path="res://menu.gd" id="1_mae5d"]
 [ext_resource type="Texture2D" uid="uid://b3dd4sosrv78j" path="res://pixel-art-ancient-ruins_611870-9986.png" id="1_ouk20"]
@@ -7,23 +7,23 @@
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4hy44"]
 texture = ExtResource("1_ouk20")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ytr4m"]
-bg_color = Color(0.34871432, 0.6936587, 0.3088391, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l48gv"]
-bg_color = Color(0.6, 0.7529412, 0.6, 1)
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ecwwl"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kk3ma"]
-bg_color = Color(0.8545848, 0.24512723, 0.22519615, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l48gv"]
+bg_color = Color(0.6, 0.752941, 0.6, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nrnbx"]
-bg_color = Color(1, 0.35754296, 0.28826448, 0.7529412)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ytr4m"]
+bg_color = Color(0.348714, 0.693659, 0.308839, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iqepy"]
 
-[node name="Menu" type="Control" unique_id=1385299720]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nrnbx"]
+bg_color = Color(1, 0.357543, 0.288264, 0.752941)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kk3ma"]
+bg_color = Color(0.854585, 0.245127, 0.225196, 1)
+
+[node name="Menu" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -33,7 +33,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_mae5d")
 
-[node name="Fundo" type="Panel" parent="." unique_id=1855525365]
+[node name="Fundo" type="Panel" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -42,7 +42,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_4hy44")
 
-[node name="Título" type="Label" parent="." unique_id=1700683702]
+[node name="Título" type="Label" parent="."]
 layout_mode = 0
 offset_left = 417.0
 offset_top = 62.0
@@ -58,31 +58,31 @@ text = "In
 Ruins"
 horizontal_alignment = 1
 
-[node name="Botões" type="VBoxContainer" parent="." unique_id=1210340564]
+[node name="Botões" type="VBoxContainer" parent="."]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.054
-anchor_top = -0.12100001
+anchor_top = -0.121
 offset_left = 493.262
-offset_top = 382.40802
+offset_top = 382.408
 offset_right = 763.054
 offset_bottom = 360.0
 theme_override_constants/separation = 20
 
-[node name="Jogar" type="Button" parent="Botões" unique_id=1004302399]
+[node name="Jogar" type="Button" parent="Botões"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_mae5d")
-theme_override_styles/normal = SubResource("StyleBoxFlat_ytr4m")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_l48gv")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ecwwl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_l48gv")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ytr4m")
 text = "J o g a r"
 
-[node name="Sair" type="Button" parent="Botões" unique_id=1887936713]
+[node name="Sair" type="Button" parent="Botões"]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_mae5d")
-theme_override_styles/normal = SubResource("StyleBoxFlat_kk3ma")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
 theme_override_styles/hover = SubResource("StyleBoxFlat_iqepy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
+theme_override_styles/normal = SubResource("StyleBoxFlat_kk3ma")
 text = "S a i r"
 
 [connection signal="pressed" from="Botões/Jogar" to="." method="_on_jogar_pressed"]
